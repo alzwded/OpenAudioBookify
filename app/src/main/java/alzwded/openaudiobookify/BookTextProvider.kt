@@ -204,7 +204,9 @@ class TxtBookTextProvider(
 
                 while (charNum != -1) {
                     val c = charNum.toChar()
-                    buffer.append(c)
+                    if (c != '\n') {
+                        buffer.append(c)
+                    }
 
                     // Check for sentence end: punctuation followed by whitespace
                     val isSentenceEnd = (prevChar.toChar() in listOf('.', '?', '!')) && 

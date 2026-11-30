@@ -1,3 +1,10 @@
+24.0
+====
+
+Fix plain .TXT parser to not yield so many line feeds, which resulted in stuttery reading.
+
+In other words, fix stuttering with plaintext files.
+
 23.0
 ====
 
